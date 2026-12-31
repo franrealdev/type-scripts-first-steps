@@ -29,7 +29,7 @@ The code starts with bugs left in on purpose. The work is to add the types, let 
 | 8. Fullstack TypeScript | `event-me`, both sides | |
 | 9. Wrapping Up | | |
 
-My notes for each section are in [`docs/notes`](docs/notes). To see only my changes: `git diff course-start`.
+My notes for each section are in [`docs/notes`](docs/notes). To see only my changes: `git diff course-start -- 1-javascript 2-annotations 3-compiler event-me`.
 
 ## Running it
 

@@ -23,3 +23,6 @@ sqlite.db
 
 # Holds only the local API address, no secret; the app needs it
 !event-me/frontend/.env
+
+# Private course library (transcripts, slides, solutions). Never commit
+.course/
