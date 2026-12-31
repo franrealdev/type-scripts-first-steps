@@ -1,24 +1,35 @@
-# TypeScript: From First Steps to Professional
+# JavaScript to TypeScript migration
 
-My work through [this course](https://master.dev/courses/typescript-first-steps/) by Anjana Vakil on Master.dev. The exercises turn buggy JavaScript into typed code, and end with `event-me`, a small full-stack events app.
+Moving JavaScript code to TypeScript one step at a time, up to a small full-stack app, so that mistakes show up while writing the code instead of when someone uses it.
 
-The starting files are hers ([exercises](https://github.com/vakila/typescript-first-steps), [event-me](https://github.com/vakila/event-me)), used with permission. Everything after the `course-start` tag is my work: `git diff course-start`.
+**Status:** in progress, started December 2026. This is my work through [TypeScript: From First Steps to Professional](https://master.dev/courses/typescript-first-steps/), a course by Anjana Vakil on Master.dev.
+
+## What's here
+
+| Project | What gets converted | Built with |
+|---|---|---|
+| [`event-me`](event-me) | A full-stack events app: a web page that lists events and takes RSVPs, and the REST API behind it | Vite, Node.js, Express, SQLite |
+| [`3-compiler`](3-compiler/exercise) | A module that creates users and events: interfaces, generics and compiler settings | TypeScript, Vitest |
+| [`2-annotations`](2-annotations/exercise) | An event lookup script: types for data, functions and missing values | TypeScript, tsx |
+| [`1-javascript`](1-javascript/exercise) | A plain JavaScript file, checked by TypeScript without converting it | TypeScript |
+
+The code starts with bugs left in on purpose. The work is to add the types, let the compiler point at the bugs, and fix them.
 
 ## Progress
 
-| Section | Lessons | Work | Done |
-|---|---|---|---|
-| 1. Introduction | 3 | | |
-| 2. TypeScript Overview | 3 | [`1-javascript`](1-javascript/exercise) | |
-| 3. TypeScript Language Fundamentals | 7 | [`2-annotations`](2-annotations/exercise) | |
-| 4. Configuring the TypeScript Compiler | 5 | [`3-compiler`](3-compiler/exercise), steps 1 to 3 | |
-| 5. Interfaces & Generics | 8 | [`3-compiler`](3-compiler/exercise), step 4 | |
-| 6. Client Application TypeScript | 10 | [`event-me/frontend`](event-me/frontend) | |
-| 7. Server Application TypeScript | 7 | [`event-me/backend`](event-me/backend) | |
-| 8. Fullstack TypeScript | 1 | `event-me`, both sides | |
-| 9. Wrapping Up | 1 | | |
+| Section | Work | Done |
+|---|---|---|
+| 1. Introduction | | |
+| 2. TypeScript Overview | `1-javascript` | |
+| 3. TypeScript Language Fundamentals | `2-annotations` | |
+| 4. Configuring the TypeScript Compiler | `3-compiler`, steps 1 to 3 | |
+| 5. Interfaces & Generics | `3-compiler`, step 4 | |
+| 6. Client Application TypeScript | `event-me/frontend` | |
+| 7. Server Application TypeScript | `event-me/backend` | |
+| 8. Fullstack TypeScript | `event-me`, both sides | |
+| 9. Wrapping Up | | |
 
-What I learned in each section, in my own words, is in [`docs/notes`](docs/notes).
+My notes for each section are in [`docs/notes`](docs/notes). To see only my changes: `git diff course-start`.
 
 ## Running it
 
@@ -43,3 +54,7 @@ The course was made with TypeScript 5.9, so this project stays on the versions f
 | `better-sqlite3` 11 | 12.10.0, the first version that supports Node 26 |
 
 npm will mention audit fixes and install scripts. Don't run `npm audit fix`: it can change the versions.
+
+## Credit
+
+The starting files are Anjana Vakil's ([exercises](https://github.com/vakila/typescript-first-steps), [event-me](https://github.com/vakila/event-me)), used with permission.
