@@ -42,18 +42,20 @@ cd event-me/backend && npm install && npm run dev    # http://localhost:3000/api
 cd event-me/frontend && npm install && npm run dev   # http://localhost:5173
 ```
 
-## Versions
+## Decisions
 
-The course was made with TypeScript 5.9, so this project stays on the versions from that time. Nothing is installed globally.
+- **TypeScript stays at 5.9.2** ([`package.json`](package.json)), the version the course teaches. With 7.1, the first exercise gives the same result with and without `--strict`, so its point is lost.
+- **Installs stop at a date** ([`.npmrc`](.npmrc)). `before=2025-08-28` makes every `npm i` pick the version from when the course was made, with nothing installed globally. The tradeoff: no later fixes, so the versions need updating before anything here is deployed.
+- **One package is newer** ([`event-me/backend/package.json`](event-me/backend/package.json)). `better-sqlite3` 11 doesn't build on Node 26, and 12.10.0 is the first version that supports it.
+
+If you follow the course videos with this repository:
 
 | The course says | Here |
 |---|---|
-| `npm i -g typescript`, `npm i -g tsx` | Skip it. `npm install` in this folder already added 5.9.2 and 4.20.5 |
+| `npm i -g typescript`, `npm i -g tsx` | Skip it. `npm install` in this folder already added them |
 | `tsc …`, `tsx …` | `npx tsc …`, `npx tsx …` |
-| `npm i -D <package>` | The same. `.npmrc` picks the version from when the course was made |
-| `better-sqlite3` 11 | 12.10.0, the first version that supports Node 26 |
 
-npm will mention audit fixes and install scripts. Don't run `npm audit fix`: it can change the versions.
+Don't run `npm audit fix`: it can change the versions.
 
 ## Credit
 
