@@ -1,0 +1,18 @@
+# Secrets
+.env
+.env.*
+.envrc
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build / deps
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
