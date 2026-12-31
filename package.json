@@ -1,0 +1,9 @@
+{
+  "name": "type-scripts-first-steps",
+  "private": true,
+  "description": "Pins the TypeScript and tsx versions the course uses. Leave \"type\" out: exercises 1 and 2 need it unset.",
+  "devDependencies": {
+    "tsx": "4.20.5",
+    "typescript": "5.9.2"
+  }
+}
