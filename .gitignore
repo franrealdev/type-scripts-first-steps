@@ -16,3 +16,10 @@ dist/
 build/
 __pycache__/
 .venv/
+
+# Course project: made when it runs
+sqlite.db
+*.tsbuildinfo
+
+# Holds only the local API address, no secret; the app needs it
+!event-me/frontend/.env
