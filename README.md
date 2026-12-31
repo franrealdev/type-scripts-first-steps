@@ -19,7 +19,7 @@ The code starts with bugs left in on purpose. The work is to add the types, let 
 
 | Section | Work | Done |
 |---|---|---|
-| 1. Introduction | | |
+| 1. Introduction | [Notes](docs/notes/refresher.md#1-introduction) | ✅ |
 | 2. TypeScript Overview | `1-javascript` | |
 | 3. TypeScript Language Fundamentals | `2-annotations` | |
 | 4. Configuring the TypeScript Compiler | `3-compiler`, steps 1 to 3 | |
